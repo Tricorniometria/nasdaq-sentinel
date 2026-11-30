@@ -26,27 +26,27 @@
   "ultimo_update_telegram": 0,
   "menu_telegram_configurado": false,
   "version_menu_telegram": 0,
-  "ultima_ejecucion": "2026-11-30T10:51:10.430197-05:00",
-  "ultimo_analisis_mensaje": "🧭 NASDAQ SENTINEL V4\n\nEstado: VIGILAR ALCISTA\nPrecio NQ: 27015.75\nEMA20 / EMA50: 26980.06 / 26985.75\nRSI14: 48.54 | ATR14: 87.27\nPuntuacion largo/corto: 3/1\n\nSesion NY: 26892.75 - 27100.00\nBalance 25%-75%: 26944.56 - 27048.19\nEquilibrio: 26996.38\nRango apertura: 26929.75 - 27100.00\nDia anterior: no disponible\n\nFVG alcista: 26981.50 - 26995.25\nFVG bajista: ninguno activo\n\nSin entrada simulada: Faltan confirmaciones tecnicas.\n\n🟢 Calidad: DATOS RECIENTES (11.2 min)\n\nUltima vela NY: 30/11/2026 10:40\nHora Nueva York: 30/11/2026 10:51\n⚠️ Simulacion educativa. No ejecuta ordenes.",
+  "ultima_ejecucion": "2026-11-30T10:56:04.666297-05:00",
+  "ultimo_analisis_mensaje": "🧭 NASDAQ SENTINEL V4\n\nEstado: VIGILAR ALCISTA\nPrecio NQ: 27006.50\nEMA20 / EMA50: 26983.02 / 26986.78\nRSI14: 49.83 | ATR14: 81.95\nPuntuacion largo/corto: 3/1\n\nSesion NY: 26892.75 - 27100.00\nBalance 25%-75%: 26944.56 - 27048.19\nEquilibrio: 26996.38\nRango apertura: 26929.75 - 27100.00\nDia anterior: no disponible\n\nFVG alcista: 26981.50 - 26985.00\nFVG bajista: ninguno activo\n\nSin entrada simulada: Faltan confirmaciones tecnicas.\n\n🟢 Calidad: DATOS RECIENTES (11.1 min)\n\nUltima vela NY: 30/11/2026 10:45\nHora Nueva York: 30/11/2026 10:56\n⚠️ Simulacion educativa. No ejecuta ordenes.",
   "ultimo_error_analisis": null,
   "ultimo_snapshot_mercado": {
-    "fecha_analisis": "2026-11-30T10:51:11.718092-05:00",
-    "ultima_vela": "2026-11-30T10:40:00-05:00",
-    "antiguedad_minutos": 11.2,
+    "fecha_analisis": "2026-11-30T10:56:05.964559-05:00",
+    "ultima_vela": "2026-11-30T10:45:00-05:00",
+    "antiguedad_minutos": 11.1,
     "calidad_datos": {
       "codigo": "VERDE",
       "semaforo": "🟢",
       "etiqueta": "DATOS RECIENTES",
-      "antiguedad_minutos": 11.2,
+      "antiguedad_minutos": 11.1,
       "operativa_permitida": true,
       "detalle": "Lectura apta para analisis simulado."
     },
     "estado": "VIGILAR ALCISTA",
-    "precio": 27015.75,
-    "ema20": 26980.061147663346,
-    "ema50": 26985.74997413318,
-    "rsi": 48.54497354497355,
-    "atr": 87.26785714285714,
+    "precio": 27006.5,
+    "ema20": 26983.016337815978,
+    "ema50": 26986.781560513256,
+    "rsi": 49.83277591973244,
+    "atr": 81.94642857142857,
     "puntos_largo": 3,
     "puntos_corto": 1,
     "niveles": {
@@ -62,13 +62,13 @@
     },
     "fvg_alcista": [
       26981.5,
-      26995.25
+      26985.0
     ],
     "fvg_bajista": null,
     "plan": null,
     "motivo_plan": "Faltan confirmaciones tecnicas."
   },
-  "ultimo_analisis_correcto": "2026-11-30T10:51:11.718092-05:00",
+  "ultimo_analisis_correcto": "2026-11-30T10:56:05.964559-05:00",
   "ultimo_estado_analizado": "VIGILAR ALCISTA",
-  "ultimo_niveles_mensaje": "📐 NIVELES NASDAQ — SESION NY\n\nPrecio: 27015.75\nMinimo / maximo: 26892.75 / 27100.00\nBalance 25%-75%: 26944.56 - 27048.19\nEquilibrio: 26996.38\nRango de apertura: 26929.75 - 27100.00\n\nFVG alcista: 26981.50 - 26995.25\nFVG bajista: ninguno activo\n\nSin plan de entrada: Faltan confirmaciones tecnicas.\n\nLectura simulada; confirmar siempre en el grafico."
+  "ultimo_niveles_mensaje": "📐 NIVELES NASDAQ — SESION NY\n\nPrecio: 27006.50\nMinimo / maximo: 26892.75 / 27100.00\nBalance 25%-75%: 26944.56 - 27048.19\nEquilibrio: 26996.38\nRango de apertura: 26929.75 - 27100.00\n\nFVG alcista: 26981.50 - 26985.00\nFVG bajista: ninguno activo\n\nSin plan de entrada: Faltan confirmaciones tecnicas.\n\nLectura simulada; confirmar siempre en el grafico."
 }
